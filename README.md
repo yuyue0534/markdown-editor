@@ -2,6 +2,7 @@
 
 > 基于 **Abricotine** 设计理念构建的前端 Markdown 编辑管理系统
 
+部署地址: https://markdown-editor-sigma-six.vercel.app/
 ---
 
 ## 🚀 快速启动
